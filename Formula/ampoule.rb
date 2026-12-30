@@ -1,8 +1,8 @@
 class Ampoule < Formula
   desc "Local hardware-isolated Linux process VM and native sandbox for coding agents"
   homepage "https://github.com/chrysopoet/ampoule"
-  url "https://github.com/chrysopoet/ampoule/releases/download/v0.1.2/ampoule-0.1.2-aarch64-apple-darwin.tar.gz"
-  sha256 "0fb5aeffeee211f48ea69090d627569481fdeb86804ffc4834294c64c549401c"
+  url "https://github.com/chrysopoet/ampoule/releases/download/v0.1.3/ampoule-0.1.3-aarch64-apple-darwin.tar.gz"
+  sha256 "fda1eaf537d4586bd50334a015f028befbc881d17b5e7ee93f88c5b723825596"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
