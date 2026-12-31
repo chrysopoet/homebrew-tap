@@ -1,8 +1,8 @@
 class PoetSandbox < Formula
   desc "Local hardware-isolated Linux process VM and native sandbox for coding agents"
   homepage "https://github.com/chrysopoet/sandbox"
-  url "https://github.com/chrysopoet/sandbox/releases/download/v0.2.0/poet-sandbox-0.2.0-aarch64-apple-darwin.tar.gz"
-  sha256 "e03a7209598e38af8107219fd6f70c84af6e6da0cf770952c56e1e6ea5d32d05"
+  url "https://github.com/chrysopoet/sandbox/releases/download/v0.2.1/poet-sandbox-0.2.1-aarch64-apple-darwin.tar.gz"
+  sha256 "8ce370c5e4620c2416c826e82f58b177fb9fd99ade7c62d05dd647e4f95544c5"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
