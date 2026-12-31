@@ -1,26 +1,35 @@
-# homebrew-tap
+# chrysopoet/homebrew-tap
 
-Homebrew tap for [chrysopoet](https://github.com/chrysopoet) tools on macOS Apple silicon.
+Homebrew tap for [Chrysopoet](https://github.com/chrysopoet) local-AI building blocks on macOS Apple silicon.
 
-## Install ampoule
+## Start here (recommended)
 
-```sh
-brew install chrysopoet/tap/ampoule
-```
-
-This installs:
-
-- `ampoule` and `ampoule-hook` in `$(brew --prefix)/bin`
-- `ampoule-belljar-runner` (signed with `com.apple.security.hypervisor`) and `ampoule-cell` in `$(brew --prefix ampoule)/libexec`
-
-Verify installation in any Git repository:
+Install `poet` plus all 5 Starter blocks (`poet-sandbox`, `poet-filter`, `poet-fit`, `poet-eval`, `poet-proxy`) with one command:
 
 ```sh
-ampoule ready vm --dir .
-ampoule run -- sh -c 'echo hello > greeting.txt'
-ampoule diff
-ampoule apply
+brew install chrysopoet/tap/poet
 ```
+
+Then verify your setup:
+
+```sh
+poet doctor
+poet sandbox run -- sh -c 'echo hello > greeting.txt'
+poet sandbox diff
+```
+
+## Standalone formulae
+
+Install any building block independently:
+
+| Formula | Command | What it does |
+|---|---|---|
+| `chrysopoet/tap/poet-sandbox` | `poet-sandbox`, `poet-sandbox-hook` | Copy-on-write process-VM sandbox with diff/apply and signed receipts |
+| `chrysopoet/tap/poet-filter` | `poet-filter` | Deterministic pipe filter that cuts noisy output while preserving failures |
+| `chrysopoet/tap/poet-fit` | `poet-fit` | Inspect GGUF/MLX models and check RAM/KV-cache fit before loading |
+| `chrysopoet/tap/poet-eval` | `poet-eval` | Statistical A/B benchmark and eval runner (Mann-Whitney U) |
+| `chrysopoet/tap/poet-proxy` | `poet-proxy` | Secret-substituting egress allowlist proxy |
+| `chrysopoet/tap/poet-budget` | `poet-budget` | Machine-wide cooperative memory and disk admission permits |
 
 ## License
 
