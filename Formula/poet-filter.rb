@@ -1,8 +1,8 @@
 class PoetFilter < Formula
   desc "Deterministic pipe filter that cuts noisy command output while preserving every error"
   homepage "https://github.com/chrysopoet/filter"
-  url "https://github.com/chrysopoet/filter/releases/download/v0.2.0/poet-filter-0.2.0-aarch64-apple-darwin.tar.gz"
-  sha256 "c7d86dcf418f9491e18b3d28aac0fc75e0e06ee112515eb83867b41bea512c6c"
+  url "https://github.com/chrysopoet/filter/releases/download/v0.3.0/poet-filter-0.3.0-aarch64-apple-darwin.tar.gz"
+  sha256 "b46da5fd53c70c719a2fc4b1b01e55515e5aedf3d40d058fd3596ea6732a664f"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
