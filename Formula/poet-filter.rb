@@ -15,7 +15,7 @@ class PoetFilter < Formula
 
   test do
     assert_match "poet-filter", shell_output("#{bin}/poet-filter --help")
-    output = pipe_output("#{bin}/poet-filter", "error: something broke\n")
+    output = pipe_output("#{bin}/poet-filter filter", "error: something broke\n")
     assert_match "error: something broke", output
   end
 end
