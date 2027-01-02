@@ -1,8 +1,8 @@
 class PoetEval < Formula
   desc "Reproducible benchmark and evaluation runner with exact statistical comparisons"
   homepage "https://github.com/chrysopoet/eval"
-  url "https://github.com/chrysopoet/eval/releases/download/v0.2.0/poet-eval-0.2.0-aarch64-apple-darwin.tar.gz"
-  sha256 "e999358c75733812dc39790dc01b139b2107872b0c2cad73284f5bfb872efcfe"
+  url "https://github.com/chrysopoet/eval/releases/download/v0.3.0/poet-eval-0.3.0-aarch64-apple-darwin.tar.gz"
+  sha256 "f25fa37eda23de11017df4155ee49d1e5e0ee47297b49ea8e66005e9950b9c33"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos

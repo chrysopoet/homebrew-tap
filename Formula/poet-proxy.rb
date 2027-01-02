@@ -1,8 +1,8 @@
 class PoetProxy < Formula
   desc "Secret-substituting egress allowlist proxy for sandboxes, containers, and CI"
   homepage "https://github.com/chrysopoet/proxy"
-  url "https://github.com/chrysopoet/proxy/releases/download/v0.2.0/poet-proxy-0.2.0-aarch64-apple-darwin.tar.gz"
-  sha256 "2099f77348ff17d16bc5214d983cc6d2dd6b52a72cf4e4da4d0f6c968ebc6c79"
+  url "https://github.com/chrysopoet/proxy/releases/download/v0.3.0/poet-proxy-0.3.0-aarch64-apple-darwin.tar.gz"
+  sha256 "e5f7d756938325c97994be3a6c679e46ba8488cb7e56cee98c75c9b1d1595ee8"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
